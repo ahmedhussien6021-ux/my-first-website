@@ -32,6 +32,36 @@
   box-sizing: border-box;
 }
 
+<script>
+document.getElementById("customerForm")
+.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+const name = document.getElementById("customerName").value;
+const email = document.getElementById("customerEmail").value;
+const phone = document.getElementById("customerPhone").value;
+const service = document.getElementById("customerService").value;
+const message = document.getElementById("customerMessage").value;
+
+const text = `New Customer Registration
+
+Name: ${name}
+Email: ${ahmedhussien6021@gmail.com}
+Phone: ${0910681662}
+Servic}
+Message: ${910681662}`;
+
+const whatsappNumber = "251910681662";
+
+window.open(
+"https://wa.me/" + 0910681662 +
+"?text=" + encodeURIComponent(text),
+"_blank"
+);
+
+});
+</script>
 body {
   font-family: Arial, sans-serif;
   background: #f4f7fb;
