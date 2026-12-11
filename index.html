@@ -1,322 +1,70 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Addis Ababa Youth Association</title>
-<style>
-* {box-sizing:border-box;}
-body {
- margin:0;
- font-family:Arial,sans-serif;
- background:#f5f8f6;
- color:#26352e;
-}
-header {
- background:#123c32;
- color:white;
- padding:20px;
-}
-nav {
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:15px;
-}
-.logo {
-  font-size: 22px;
-  font-weight: bold;
-  line-height: 1.4;
-}
-
-.logo span {
-  display: block;
-}
-
-.logo small {
-  display: block;
-  font-size: 12px;
-  color: #d5e9dc;
-  font-weight: normal;
-}
-nav a {
- color:white;
- text-decoration:none;
- margin:8px;
-}
-.hero {
- text-align:center;
- padding:85px 20px;
- background:#e0eee6;
-}
-.hero h1 {color:#176c4c;font-size:38px;}
-.hero p {font-size:19px;}
-.btn {
- display:inline-block;
- background:#176c4c;
- color:white;
- padding:14px 25px;
- text-decoration:none;
- border-radius:6px;
-}
-section {
- padding:45px 20px;
- text-align:center;
-}
-.cards {
- display:flex;
- flex-wrap:wrap;
- justify-content:center;
- gap:20px;
-}
-.card {
- background:white;
- padding:25px;
- border-radius:10px;
- width:260px;
- box-shadow:0 2px 10px #ddd;
-}
-
-<section id="social">
-<h2>Connect With Us</h2>
-
-<p>Follow Addis Ababa Youth Association.</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>Facebook</h3>
-<a href="https://www.facebook.com/"
-target="_blank">Visit Facebook</a>
-</div>
-
-<div class="card">
-<h3>Telegram</h3>
-<a href="https://telegram.org/"
-target="_blank">Visit Telegram</a>
-</div>
-
-<div class="card">
-<h3>Email</h3>
-<a href="mailto:">Send Email</a>
-</div>
-
-</div>
-</section>
- footer {
- background:#123c32;
- color:white;
- text-align:center;
- padding:25px;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAMA - My Profile</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f5ff;
+      color: #17345c;
+    }
+    header {
+      background: #0756c9;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .profile {
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 15px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+    }
+    input, textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      margin-top: 7px;
+      border: 1px solid #ccd6e5;
+      border-radius: 8px;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      background: #0756c9;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+    }
+  </style>
 </head>
 <body>
-
-<header>
-<nav>
-<div class="logo">
-  <span>🌟 ADDIS ABABA</span>
-  <span>YOUTH ASSOCIATION</span>
-  <small>Empowering Youth, Supporting Communities</small>
-</div>
-<a href="#home">Home | መነሻ</a>
-<a href="#about">About | ስለ እኛ</a>
-<a href="#projects">Projects | ፕሮጀክቶች</a>ts</a>
-<a href="#gallery">Gallery | የፎቶ ማዕከል</a>
-<a href="#contact">Contact | አግኙን</a>
-</div>
-</nav>
-</header>
-
-<div class="hero" id="home">
-<h1>Empowering Youth, Transforming Communities</h1>
-<h2>ወጣቶችን ማብቃት፣ ማህበረሰቦችን መለወጥ</h2>
-
-<p>Welcome to Addis Ababa Youth Association</p>
-<p>ወደ አዲስ አበባ ወጣቶች ማህበር በደህና መጡ።</p>
-<a class="btn" href="#about">Learn More</a>
-</div>
-
-<section id="about">
-<h2>About Us</h2>
-<p>Working together for youth empowerment
-and community development in Addis Ababa.</p>
-
-<p>
-በአዲስ አበባ የወጣቶችን አቅም ለማጎልበት
-እና ለማህበረሰቡ እድገት በጋራ እንሰራለን።
-</p>
-</section>
-
-<section id="mission">
-<h2>Our Mission | ተልዕኳችን</h2>
-<p>
-To empower youth, support vulnerable families
-and promote sustainable community development
-in Addis Ababa.
-</p>
-<p>
-ወጣቶችን ለማብቃት፣ ተጋላጭ ቤተሰቦችን
-ለመደገፍ እና በአዲስ አበባ ዘላቂ የማህበረሰብ
-እድገትን ለማስፋፋት መስራት።
-</p>
-</section>
-
-<section id="vision">
-<h2>Our Vision | ራዕያችን</h2>
-<p>
-A society where every young person has
-opportunities and every family enjoys
-a better quality of life.
-</p>
-
-<p>
-እያንዳንዱ ወጣት የልማት እድል የሚያገኝበትና
-እያንዳንዱ ቤተሰብ የተሻለ የኑሮ ጥራት
-የሚያገኝባት ማህበረሰብ መፍጠር።
-</p>
-</section>
-<section id="values">
-<h2>Our Core Values | ዋና እሴቶቻችን</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🤝 Unity | አንድነት</h3>
-<p>Working together for a better community.</p>
-<p>ለተሻለ ማህበረሰብ በጋራ መስራት።</p>
-</div>
-
-<div class="card">
-<h3>❤️ Compassion | ርኅራኄ</h3>
-<p>Supporting vulnerable people and families.</p>
-<p>ተጋላጭ የሆኑ ሰዎችንና ቤተሰቦችን መደገፍ።</p>
-</div>
-
-<div class="card">
-<h3>⭐ Integrity | ታማኝነት</h3>
-<p>Promoting honesty and accountability.</p>
-<p>ታማኝነትንና ተጠያቂነትን ማስፋፋት።</p>
-</div>
-
-<div class="card">
-<h3>🌱 Empowerment | አቅምን ማጎልበት</h3>
-<p>Creating opportunities for young people.</p>
-<p>ለወጣቶች የልማትና የዕድገት እድሎችን መፍጠር።</p>
-</div>
-
-</div>
-</section>
- <section id="projects">
-<h2>Our Projects | ፕሮጀክቶቻችን</h2>
-<div class="cards">
-<div class="card">
-<h3>Youth Empowerment | የወጣቶች አቅም ማጎልበት</h3>
-<p>Supporting youth skills and opportunities.</p>
-<p>የወጣቶችን ክህሎት ማሳደግና የሥራ እድሎችን መፍጠር።</p>
-</div>
-<div class="card">
-<h3>Housing Support | የቤት ድጋፍ</h3>
-<p>Improving living conditions for vulnerable families.</p>
-<p>ተጋላጭ የሆኑ ቤተሰቦችን የኑሮ ሁኔታ ማሻሻል።</p>
-</div>
-<div class="card">
-<h3>Community Development | የማህበረሰብ ልማት</h3>
-<p>Building stronger and healthier communities.</p>
-<p>ጠንካራና ጤናማ ማህበረሰቦችን መገንባት።</p>
-</div>
-</div>
-</section>
-
-<div class="card">
-<h3>Housing Projects</h3>
-<p>Our efforts to improve living conditions.</p>
-</div>
-
-<div class="card">
-<h3>Community Support</h3>
-<p>Community development and humanitarian activities.</p>
-</div>
-
-<div class="card">
-<h3>Volunteer Activities</h3>
-<p>Youth volunteering and social engagement.</p>
-</div>
-
-</div>
-</section>
-<section id="news">
-<h2>News & Updates</h2>
-
-<p>Latest news and activities of our association.</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>Youth Development</h3>
-<p>Updates about youth empowerment and skills development programs.</p>
-</div>
-
-<div class="card">
-<h3>Housing Support</h3>
-<p>Updates about housing improvement projects for vulnerable families.</p>
-</div>
-
-<div class="card">
-<h3>Community Activities</h3>
-<p>News about our community engagement and volunteer activities.</p>
-</div>
-
-</div>
-</section>
-<section id="contact">
-<h2>Contact Us | ያግኙን</h2>
-
-<p>We would love to hear from you. | ከእርስዎ መልእክት መቀበል ደስ ይለናል።</p>
-
-<div class="cards">
-
-<div class="card">
-<h3>📍 Our Location</h3>
-<p>Addis Ababa, Ethiopia</p>
-</div>
-
-<div class="card">
-<h3>📧 Email Address</h3>
-<p>Organization Email</p>
-</div>
-
-<div class="card">
-<h3>🤝 Partnership</h3>
-<p>Join us in supporting our community.</p>
-</div>
-
-</div>
-
-</section>
-<section id="social">
-<h2>Connect With Us</h2>
-<p>Follow Addis Ababa Youth Association.</p>
-
-<div class="cards">
-<div class="card">
-<h3>Facebook</h3>
-<a href="https://www.facebook.com/YOUR_PAGE" target="_blank">Visit Our Facebook</a>
-</div>
-
-<div class="card">
-<h3>Telegram</h3>
-<a href="https://t.me/YOUR_CHANNEL" target="_blank">Join Our Telegram</a>
-</div>
-</div>
-</section>
-
-<footer>
-<p>© 2026 Addis Ababa Youth Association</p>
-<p>Empowering Youth, Supporting Communities</p>
-</footer>
-
+  <header>SAMA</header>
+  <main class="profile">
+    <h2>My Profile</h2>
+    <label>Full Name</label>
+    <input type="text" placeholder="Enter your full name">
+    <label>Username</label>
+    <input type="text" placeholder="Choose a username">
+    <label>Country</label>
+    <input type="text" placeholder="Your country">
+    <label>Bio</label>
+    <textarea placeholder="Tell us about yourself"></textarea>
+    <label>Profile Photo</label>
+    <input type="file" accept="image/*">
+    <button type="button">Save Profile</button>
+  </main>
 </body>
 </html>
